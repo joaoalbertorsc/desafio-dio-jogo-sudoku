@@ -1,5 +1,7 @@
 # Jogo de Sudoku em Java Swing
 
+![Screenshot do Jogo de Sudoku](src/main/resources/sudoku-print.png)
+
 Um jogo de Sudoku clássico e completo, desenvolvido em Java com uma interface gráfica interativa construída utilizando a biblioteca Swing. Este projeto foi desenvolvido como parte de um desafio de projeto do bootcamp de Java da [DIO.me](https://web.dio.me/home).
 
 ---
